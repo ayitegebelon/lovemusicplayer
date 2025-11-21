@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Hearts | Music & Animation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="particles-container" id="particles"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>Eternal Love</h1>
+        </div>
+        
+        <div class="name-input-section">
+            <h3>Enter Your Names</h3>
+            <div class="input-group">
+                <input type="text" class="name-input" id="name1" placeholder="First Name" value="Iman">
+                <input type="text" class="name-input" id="name2" placeholder="Second Name" value="Ayitegeb">
+                <button class="submit-btn" id="submitNames">
+                    <i class="fas fa-heart"></i> Create Love Animation
+                </button>
+            </div>
+        </div>
+        
+        <div class="couple-names" id="coupleNames"></div>
+        
+        <div class="hearts-section">
+            <div class="heart-container">
+                <div class="heart"></div>
+                <div class="heart-inner"></div>
+                <div class="initials" id="initials">I/A</div>
+            </div>
+        </div>
+        
+        <div class="message" id="loveMessageText">
+            Two souls intertwined in a cosmic dance of love. Your bond transcends time and space.
+        </div>
+
+        <div class="music-player">
+            <div class="player-header">
+                <div class="player-title">Love Music Player</div>
+                <label class="upload-btn">
+                    <i class="fas fa-upload"></i> Upload Song
+                    <input type="file" id="fileInput" accept="audio/*">
+                </label>
+            </div>
+            
+            <div class="track-info">
+                <div class="track-name" id="trackName">No song selected</div>
+                <div class="file-info" id="fileInfo">Upload a love song to begin</div>
+            </div>
+
+            <div class="progress-container" id="progressContainer">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="time-display">
+                <span id="currentTime">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+
+            <div class="player-controls">
+                <button class="control-btn" id="prevBtn" disabled>
+                    <i class="fas fa-step-backward"></i>
+                </button>
+                <button class="control-btn play-btn" id="playBtn" disabled>
+                    <i class="fas fa-play"></i>
+                </button>
+                <button class="control-btn" id="pauseBtn" disabled>
+                    <i class="fas fa-pause"></i>
+                </button>
+                <button class="control-btn" id="stopBtn" disabled>
+                    <i class="fas fa-stop"></i>
+                </button>
+                <button class="control-btn" id="nextBtn" disabled>
+                    <i class="fas fa-step-forward"></i>
+                </button>
+            </div>
+
+            <div class="volume-control">
+                <i class="fas fa-volume-up"></i>
+                <input type="range" min="0" max="1" step="0.1" value="0.7" class="volume-slider" id="volumeSlider">
+            </div>
+
+            <div class="audio-visualizer" id="visualizer"></div>
+        </div>
+
+        <div class="interactive-section">
+            <button class="btn" id="moreHearts">
+                <i class="fas fa-heart"></i> More Hearts
+            </button>
+            <button class="btn" id="changeColors">
+                <i class="fas fa-palette"></i> Change Colors
+            </button>
+            <button class="btn" id="pulseEffect">
+                <i class="fas fa-wave-pulse"></i> Pulse Effect
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
